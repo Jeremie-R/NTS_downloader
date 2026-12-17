@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+downloads/
+*.mp3
+*.m4a
+*.part
+*.jpg
+*.webp
